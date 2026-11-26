@@ -1,42 +1,19 @@
-# Portfolio — C#
+# C# practice projects
 
-A collection of small, self-contained .NET console projects demonstrating modern C#.
+Four small console projects I wrote while learning C#. Each one is its own folder, and each runs with `dotnet run` (.NET 8 or newer).
 
-| Project | What it demonstrates | Run |
-|---|---|---|
-| [**Calculator**](Calculator/) | Recursive-descent parser, expression tree, polymorphism | `dotnet run` |
-| [**ProblemSolving**](ProblemSolving/) | 11 classic algorithms + self-testing runner | `dotnet run` |
-| [**NumberGuessing**](NumberGuessing/) | Game loop, adaptive bounds, input validation | `dotnet run` |
-| [**PasswordGenerator**](PasswordGenerator/) | CSPRNG, rejection sampling, Fisher–Yates shuffle | `dotnet run` |
-
----
-
-## 🛠️ Requirements
-
-- .NET 8 SDK or newer
-
-## 🚀 Run any project
+| Project | What's in it |
+|---|---|
+| [Calculator](Calculator/) | Expression parser (recursive descent) that builds an expression tree |
+| [ProblemSolving](ProblemSolving/) | 11 classic algorithms with a runner that checks its own answers |
+| [NumberGuessing](NumberGuessing/) | Guessing game that narrows the range, with input validation |
+| [PasswordGenerator](PasswordGenerator/) | Uses `RandomNumberGenerator` and a Fisher-Yates shuffle |
 
 ```bash
-cd Calculator        # or ProblemSolving / NumberGuessing / PasswordGenerator
+cd Calculator
 dotnet run
 ```
 
----
+Along the way I used pattern matching, switch expressions, tuples, ranges, local functions and LINQ.
 
-## 🎯 Modern C# used across the projects
-
-- Abstract / sealed classes & inheritance
-- Pattern matching and `switch` expressions
-- Tuples and deconstruction
-- Range and index operators (`arr[..n]`)
-- Local functions
-- LINQ
-- `System.Security.Cryptography` (`RandomNumberGenerator`)
-- `Environment.Exit` for CI-friendly test results
-
----
-
-## 👤 Author
-
-**Mahmoud Saleh** — [@bodysale5678az-svg](https://github.com/bodysale5678az-svg)
+Mahmoud Saleh
